@@ -34,8 +34,9 @@ Nesne Tabanlı Programlama (YMH 219) dersi için hazırlanmış **eğitsel** bir
 
 ## Ekran Görüntüleri
 <!-- Windows'ta alınan en az 2 görüntüyü screenshots/ klasörüne koyup aşağıya ekleyin -->
-![Kayıt kapalı](screenshots/kayit-kapali.png)
-![Kayıt açık](screenshots/kayit-acik.png)
+<img width="646" height="516" alt="keyeventlogger2" src="https://github.com/user-attachments/assets/1a1ed113-ff36-47d4-86fa-4076fb47e496" />
+<img width="640" height="511" alt="keyeventlogger" src="https://github.com/user-attachments/assets/82af4c5c-b1c1-4414-9968-f15826cae673" />
+
 
 ## Bilinen Sınırlamalar
 - Yalnızca pencere odaktayken çalışır (bilinçli tasarım).
